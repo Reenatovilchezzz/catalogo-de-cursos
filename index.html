@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academia - Catálogo de Cursos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Academia - Catálogo de Cursos</h1>
+      <p>Encuentra el curso ideal para ti</p>
+    </header>
+
+    <main>
+      <section class="filtros">
+        <input
+          type="text"
+          id="buscador"
+          placeholder="Buscar curso por nombre..."
+        />
+        <div class="categorias">
+          <button class="btn-categoria active" data-categoria="Todos">
+            Todos
+          </button>
+          <button class="btn-categoria" data-categoria="Programación">
+            Programación
+          </button>
+          <button class="btn-categoria" data-categoria="Diseño">Diseño</button>
+          <button class="btn-categoria" data-categoria="Data">Data</button>
+          <button class="btn-categoria" data-categoria="Ofimática">
+            Ofimática
+          </button>
+          <button class="btn-categoria" data-categoria="Marketing">
+            Marketing
+          </button>
+        </div>
+      </section>
+
+      <section id="catalogo-cursos" class="catalogo"></section>
+
+      <div id="modal-detalle" class="modal">
+        <div class="modal-contenido">
+          <span class="cerrar-modal">&times;</span>
+          <div id="detalle-curso"></div>
+        </div>
+      </div>
+
+      <section class="formulario-section">
+        <h2>Formulario de Consulta</h2>
+        <form id="form-consulta">
+          <label>Nombre:</label>
+          <input type="text" id="nombre" required />
+
+          <label>Correo:</label>
+          <input type="email" id="correo" required />
+
+          <label>Curso de interés:</label>
+          <select id="curso-interes" required>
+            <option value="">Seleccione un curso</option>
+          </select>
+
+          <label>Mensaje:</label>
+          <textarea id="mensaje" rows="4" required></textarea>
+
+          <button type="submit">Enviar</button>
+          <p id="mensaje-form" class="mensaje-form"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

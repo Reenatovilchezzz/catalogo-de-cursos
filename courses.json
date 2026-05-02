@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nombre": "JavaScript Básico",
+    "imagen": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400",
+    "categoria": "Programación",
+    "nivel": "Básico",
+    "profesor": "Carlos Mendoza",
+    "duracion": "4 semanas",
+    "precio": 120,
+    "disponible": true,
+    "descripcion": "Aprende los fundamentos de JavaScript desde cero. Variables, funciones, DOM y más.",
+    "temario": [
+      "Variables y Tipos de Datos",
+      "Funciones",
+      "DOM Manipulation",
+      "Eventos",
+      "Async JS"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Diseño UX/UI con Figma",
+    "imagen": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400",
+    "categoria": "Diseño",
+    "nivel": "Intermedio",
+    "profesor": "María López",
+    "duracion": "6 semanas",
+    "precio": 180,
+    "disponible": true,
+    "descripcion": "Domina Figma y crea interfaces que los usuarios amen. De wireframes a prototipos.",
+    "temario": [
+      "Fundamentos UX",
+      "Design Systems",
+      "Prototipado",
+      "User Testing",
+      "Handoff a Devs"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Excel para Análisis de Datos",
+    "imagen": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400",
+    "categoria": "Data",
+    "nivel": "Básico",
+    "profesor": "Fernando Silva",
+    "duracion": "5 semanas",
+    "precio": 95,
+    "disponible": false,
+    "descripcion": "Convierte datos en decisiones. Tablas dinámicas, fórmulas avanzadas y dashboards.",
+    "temario": [
+      "Fórmulas Avanzadas",
+      "Tablas Dinámicas",
+      "Power Query",
+      "Dashboards",
+      "Macros Básicas"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Marketing Digital Fundamentals",
+    "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400",
+    "categoria": "Marketing",
+    "nivel": "Básico",
+    "profesor": "Andrea Torres",
+    "duracion": "4 semanas",
+    "precio": 140,
+    "disponible": true,
+    "descripcion": "Curso introductorio sobre campañas digitales y redes sociales.",
+    "temario": ["SEO", "Redes Sociales", "Publicidad Digital", "Métricas"]
+  },
+  {
+    "id": 5,
+    "nombre": "Word y PowerPoint Empresarial",
+    "imagen": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400",
+    "categoria": "Ofimática",
+    "nivel": "Básico",
+    "profesor": "Jorge Ramírez",
+    "duracion": "3 semanas",
+    "precio": 80,
+    "disponible": true,
+    "descripcion": "Documentos y presentaciones de nivel profesional para el mundo corporativo.",
+    "temario": [
+      "Estilos en Word",
+      "Tablas y Gráficos",
+      "Animaciones en PPT",
+      "Plantillas Corporativas"
+    ]
+  }
+]
